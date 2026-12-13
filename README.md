@@ -9,4 +9,4 @@
 
 **Stack:** Power BI · DAX · Microsoft Fabric (Warehouse, Lakehouse, Direct Lake, pipelines) · T-SQL · Python · Paginated reports · DAX Studio · VertiPaq Analyzer
 
-📫 LinkedIn: your-linkedin-url · Email: namitasamant6@gmal.com
+📫 LinkedIn: in/namita-samant-2706b3129 · Email: namitasamant6@gmal.com
